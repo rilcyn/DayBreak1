@@ -1,0 +1,100 @@
+[
+  {
+    "id": "kitchen-1",
+    "name": "Midnight Commissary",
+    "type": "Kitchen",
+    "city": "Hoboken, NJ",
+    "price_hr": 44,
+    "img": "https://picsum.photos/seed/201/1200/800",
+    "equipment": [
+      "Convection oven",
+      "6-burner range",
+      "Mixer",
+      "Walk-in fridge"
+    ],
+    "offhours": "8:00 PM \u2013 5:00 AM",
+    "insurance_required": true,
+    "verified": true,
+    "utilization": 34,
+    "rating": 4.9,
+    "rules": [
+      "No deep frying after 1am",
+      "Clean & sanitize surfaces",
+      "BYO containers"
+    ],
+    "host": "Rosa\u2019s Foods LLC"
+  },
+  {
+    "id": "gym-1",
+    "name": "IronTemple Studio",
+    "type": "Gym",
+    "city": "Jersey City, NJ",
+    "price_hr": 35,
+    "img": "https://picsum.photos/seed/305/1200/800",
+    "equipment": [
+      "Racks",
+      "Barbells",
+      "Kettlebells",
+      "Mats"
+    ],
+    "offhours": "9:00 PM \u2013 6:00 AM",
+    "insurance_required": true,
+    "verified": true,
+    "utilization": 22,
+    "rating": 4.8,
+    "rules": [
+      "No chalk on floor",
+      "Re-rack weights",
+      "Music < 85 dB"
+    ],
+    "host": "IronTemple LLC"
+  },
+  {
+    "id": "studio-1",
+    "name": "Canvas Lightbox",
+    "type": "Photo Studio",
+    "city": "Newark, NJ",
+    "price_hr": 28,
+    "img": "https://picsum.photos/seed/407/1200/800",
+    "equipment": [
+      "C-stands",
+      "Softboxes",
+      "Backdrop system"
+    ],
+    "offhours": "7:00 PM \u2013 7:00 AM",
+    "insurance_required": false,
+    "verified": true,
+    "utilization": 41,
+    "rating": 4.7,
+    "rules": [
+      "No glitter/confetti",
+      "Protect cyc wall",
+      "No smoke without approval"
+    ],
+    "host": "CLX Studios"
+  },
+  {
+    "id": "maker-1",
+    "name": "HarborWorks Loft",
+    "type": "Makerspace",
+    "city": "Bayonne, NJ",
+    "price_hr": 32,
+    "img": "https://picsum.photos/seed/509/1200/800",
+    "equipment": [
+      "3D printer",
+      "Laser cutter",
+      "Soldering bench"
+    ],
+    "offhours": "6:30 PM \u2013 8:00 AM",
+    "insurance_required": true,
+    "verified": false,
+    "utilization": 18,
+    "rating": 4.6,
+    "rules": [
+      "Wear PPE",
+      "No unsupervised laser use",
+      "Clean bench after use"
+    ],
+    "host": "HarborWorks"
+  }
+]
